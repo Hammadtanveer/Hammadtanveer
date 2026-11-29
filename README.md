@@ -1,54 +1,49 @@
-<a href="https://hammad-portfolio-bice.vercel.app/">
-  <img src="./assets/hero.png" width="100%" alt="Hammad Tanveer. Software engineer in New Delhi building Android and applied AI. 177 Android host tests passed and 3 AnkiDroid PRs merged.">
-</a>
+<div align="center">
 
-[Portfolio](https://hammad-portfolio-bice.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/hammad-tanveer-) · [Email](mailto:hammadtanveer247@gmail.com)
+# Hammad Tanveer
 
-I build Kotlin apps that handle real-world workflows and Python tools that stream model responses. I’m open to Android, software engineering, and applied AI roles in Delhi NCR or remotely.
+**Software Engineer** — Android *(Kotlin · Jetpack Compose · KMP)* &nbsp;|&nbsp; Applied AI *(Python · LLM APIs)*
+<br/>
+**🌐 Portfolio: [hammad-portfolio-bice.vercel.app](https://hammad-portfolio-bice.vercel.app/)** &nbsp;·&nbsp; <sub>New Delhi, India</sub>
 
-## Selected *works*
+<br/><br/>
 
-<p>
-  <a href="https://github.com/Hammadtanveer/campus-connect"><img src="./assets/campus-connect.png" width="48%" alt="Campus Connect. Android and Firebase app for notes, events, and placements. View source."></a>
-  <a href="https://github.com/Hammadtanveer/CodeSage.ai"><img src="./assets/codesage.png" width="48%" alt="CodeSage.ai. Python and Gemini code reviewer with streamed feedback. View source."></a>
+<a href="https://hammad-portfolio-bice.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-C6A162?style=for-the-badge&logo=vercel&logoColor=0D0D0C" alt="Portfolio"/></a>
+&nbsp;
+<a href="https://www.linkedin.com/in/hammad-tanveer-"><img src="https://img.shields.io/badge/LinkedIn-151513?style=for-the-badge&logo=linkedin&logoColor=C6A162" alt="LinkedIn"/></a>
+&nbsp;
+<a href="https://play.google.com/store/apps/details?id=com.hammadtanveer.campusconnect"><img src="https://img.shields.io/badge/Google_Play-151513?style=for-the-badge&logo=google-play&logoColor=C6A162" alt="Google Play"/></a>
+&nbsp;
+<a href="mailto:hammadtanveer247@gmail.com"><img src="https://img.shields.io/badge/Email-151513?style=for-the-badge&logo=gmail&logoColor=C6A162" alt="Email"/></a>
+
+</div>
+
+<br/>
+
+### Highlights
+
+- **Freelance Android / KMP Developer** *(Aug 2026 – Present)* — Delivered Android & configured iOS for a shared KMP carpooling app (Ktor, mutex JWT refresh, **177 passing tests**).
+- **Campus Connect** — Published Android app on [Google Play](https://play.google.com/store/apps/details?id=com.hammadtanveer.campusconnect) + first-author paper in *IJERT ICTEM 2.0* (`May 2026`).
+- **Open Source @ [AnkiDroid](https://github.com/ankidroid/Anki-Android)** *(10M+ installs)* — 3 merged Kotlin PRs ([`#20564`](https://github.com/ankidroid/Anki-Android/pull/20564), [`#20485`](https://github.com/ankidroid/Anki-Android/pull/20485), [`#20474`](https://github.com/ankidroid/Anki-Android/pull/20474)).
+- **Applied AI** — Built [CodeSage.ai](https://github.com/Hammadtanveer/CodeSage.ai) (Gemini SSE code reviewer) and [HireLens](https://github.com/Hammadtanveer/HireLens) (explainable resume ranker).
+
+---
+
+### Core Stack
+
+- **Android & Multiplatform:** Kotlin · Java · Jetpack Compose · Material 3 · Kotlin Multiplatform · Compose Multiplatform · Coroutines & Flow · MVVM / MVI · Hilt · Koin · WorkManager
+- **Applied AI & ML:** Python · Google Gemini API · LLM Integration · Prompt Design · Server-Sent Events · scikit-learn
+- **Backend & Tooling:** Ktor · REST APIs · Firebase (Auth, Firestore, Cloud Functions) · JWT · SQL · Kotlin Test · Gradle · GitHub Actions
+
+---
+
+### GitHub Overview
+
+<p align="center">
+  <img src="https://github-readme-stats-ten-pied-19.vercel.app/api?username=Hammadtanveer&show_icons=true&bg_color=0D0D0C&title_color=C6A162&icon_color=C6A162&text_color=F4F1EA&border_color=262522&count_private=true&rank_icon=github" width="49%" alt="GitHub Stats"/>
+  <img src="https://github-readme-stats-ten-pied-19.vercel.app/api/top-langs/?username=Hammadtanveer&layout=compact&bg_color=0D0D0C&title_color=C6A162&text_color=F4F1EA&border_color=262522&langs_count=6" width="49%" alt="Top Languages"/>
 </p>
-<p>
-  <a href="https://github.com/Hammadtanveer/HireLens"><img src="./assets/hirelens.png" width="48%" alt="HireLens. Python and scikit-learn resume matching with explained scores. View source."></a>
-  <a href="https://hammad-portfolio-bice.vercel.app/#projects"><img src="./assets/unloop.png" width="48%" alt="Unloop. Kotlin Multiplatform app for focus sessions and app blocking. In development. View portfolio."></a>
+
+<p align="center">
+  <strong>Full projects, experience &amp; resume → <a href="https://hammad-portfolio-bice.vercel.app/">hammad-portfolio-bice.vercel.app</a></strong>
 </p>
-
-[Campus Connect on Google Play](https://play.google.com/store/apps/details?id=com.hammadtanveer.campusconnect) · [HireLens live demo](https://hirelens-b0wn.onrender.com/)
-
-## Technical *toolkit*
-
-<img src="./assets/toolkit.png" width="100%" alt="Android and KMP: Kotlin, Compose, Flow, Hilt. Applied AI: Python, Gemini API, SSE, scikit-learn. Backend and quality: Ktor, Firebase, Kotlin Test, GitHub Actions.">
-
-## Engineering *notes*
-
-<details>
-<summary><strong>Freelance carpooling app</strong> · Shipping a multi-seat booking flow</summary>
-
-I delivered the Android build, configured the iOS target, and built ride publishing, route search, and seat booking in Kotlin Multiplatform. The booking flow sends multiple seats in one Ktor request and reuses the same idempotency key on retries to avoid duplicate bookings. I recorded **177 passing Android host tests across 17 suites**, covering booking, retries, authentication, and route handling.
-
-</details>
-
-<details>
-<summary><strong>Campus Connect</strong> · Live data and access control</summary>
-
-I used Firestore and Kotlin Flow for live updates, WorkManager for background sync, and Firebase security rules and custom claims for role-based access.
-
-</details>
-
-## Open *source*
-
-Three merged contributions to [AnkiDroid](https://github.com/ankidroid/Anki-Android).
-
-- [**#20485**](https://github.com/ankidroid/Anki-Android/pull/20485) · Added validated stepper controls to Learn Ahead and Timebox settings and tested them on an API 36 emulator.
-- [**#20564**](https://github.com/ankidroid/Anki-Android/pull/20564) · Removed unused imports across 18 Kotlin files and passed lint and ktlint checks.
-- [**#20474**](https://github.com/ankidroid/Anki-Android/pull/20474) · Simplified redundant Kotlin constructs in deck and card browser code.
-
-## Research & *recognition*
-
-- First author of the [CampusConnect study](https://www.ijert.org/campusconnect-a-smart-android-platform-to-boost-student-engagement-and-resource-sharing-on-campus-ijertconv14is040076), published in IJERT’s ICTEM 2.0 issue in 2026.
-- Top 10 in the Open Innovation Track at Hack with Uttar Pradesh 2025.
-- B.Tech. in Computer Science and Engineering, Moradabad Institute of Technology (AKTU), 2026 · AKTU Tuition Fee Waiver Scholar.
